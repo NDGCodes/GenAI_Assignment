@@ -1,0 +1,12 @@
+{
+  "path": "/career/analyze",
+  "port": 3003,
+  "requests": [
+    { "name": "Frontend role, React skills", "body": { "targetRole": "Frontend Developer", "currentSkills": ["HTML", "CSS", "JavaScript", "React"], "experienceLevel": "Fresher", "location": "India" } },
+    { "name": "Backend role, Node.js skills", "body": { "targetRole": "Backend Developer", "currentSkills": ["JavaScript", "Node.js", "Express", "MongoDB"], "experienceLevel": "Fresher", "location": "India" } },
+    { "name": "AI Engineer, no AI skills", "body": { "targetRole": "AI Engineer", "currentSkills": [], "experienceLevel": "Fresher", "location": "India" } },
+    { "name": "Different location", "body": { "targetRole": "Backend Developer", "currentSkills": ["Java", "Spring Boot"], "experienceLevel": "2 years", "location": "Berlin, Germany" } },
+    { "name": "Missing target role (expect 400)", "body": { "currentSkills": ["JavaScript"], "experienceLevel": "Fresher", "location": "India" } },
+    { "name": "Bonus: 8 weeks available", "body": { "targetRole": "Data Analyst", "currentSkills": ["Excel"], "experienceLevel": "Fresher", "location": "Bengaluru", "weeksAvailable": 8 } }
+  ]
+}

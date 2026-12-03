@@ -1,0 +1,28 @@
+{
+  "name": "ai-engineering-week-1",
+  "version": "1.0.0",
+  "description": "AI Engineering Week 1 assignments: six Express + Gemini backends",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "start:01": "node 01-customer-support/server.js",
+    "start:02": "node 02-interview-evaluator/server.js",
+    "start:03": "node 03-career-research/server.js",
+    "start:04": "node 04-university-helpdesk/server.js",
+    "start:05": "node 05-expense-assistant/server.js",
+    "start:06": "node 06-shopping-advisor/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@google/genai": "^3.7.0",
+    "@langchain/core": "^1.5.2",
+    "@langchain/google": "^0.2.18",
+    "@langchain/tavily": "^1.2.1",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "langchain": "^1.6.10",
+    "zod": "^4.6.7"
+  }
+}

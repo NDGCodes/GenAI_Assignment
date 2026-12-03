@@ -1,0 +1,13 @@
+{
+  "path": "/shopping/chat",
+  "port": 3006,
+  "requests": [
+    { "name": "MacBook Air price", "body": { "prompt": "Price of MacBook Air?" } },
+    { "name": "Laptops <= 60,000", "body": { "prompt": "Which laptops do you have under or equal to INR 60,000?" } },
+    { "name": "Dell availability", "body": { "prompt": "Is Dell Inspiron available?" } },
+    { "name": "Available 16GB laptop within 60,000", "body": { "prompt": "I am a software engineering student looking for a laptop within 60000 with at least 16GB RAM. What should I buy from your store?" } },
+    { "name": "Online comparison", "body": { "prompt": "Compare the ASUS Vivobook price in your store with online prices." } },
+    { "name": "Laptop + accessories bundle", "body": { "prompt": "I need a laptop and accessories within INR 60,000 total. What do you suggest?" } },
+    { "name": "General knowledge (no tools)", "body": { "prompt": "What is an operating system?" } }
+  ]
+}

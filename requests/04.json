@@ -1,0 +1,13 @@
+{
+  "path": "/helpdesk/chat",
+  "port": 3004,
+  "requests": [
+    { "name": "Library at 9 PM", "body": { "prompt": "Can I enter the library at 9 PM?" } },
+    { "name": "Fee deadline", "body": { "prompt": "When must I pay fees?" } },
+    { "name": "70% attendance", "body": { "prompt": "Is 70% attendance enough?" } },
+    { "name": "Exams and fees (two topics)", "body": { "prompt": "When are exams and fees due?" } },
+    { "name": "Missing information", "body": { "prompt": "What is the hostel Wi-Fi password?" } },
+    { "name": "Scholarship not guaranteed", "body": { "prompt": "Am I guaranteed a scholarship with 9.2 CGPA?" } },
+    { "name": "Empty prompt (expect 400)", "body": { "prompt": "" } }
+  ]
+}
